@@ -1,95 +1,21 @@
 # O-Terminal
 
-**SCP-XXXX - "O-Terminal"**
+**SCP-XXXX — “O-Terminal”** é um projeto de ARG (jogo de realidade alternativa) de horror psicológico, inspirado no universo ficcional da Fundação SCP. O texto SCP incluído é um **rascunho ficcional, não oficial**; não há indicação de publicação ou aprovação por uma wiki.
 
-Um projeto ARG (Alternate Reality Game) baseado no universo da Fundação SCP.
+## Conceito
 
----
+O-Terminal é uma anomalia que se manifesta como um terminal CRT dos anos 80. Ele observa, prevê e se importa. Surge espontaneamente após eventos anômalos, conhece informações pessoais não compartilhadas e avisa em vez de ameaçar. O relatório ficcional atribui a ele 94,7% de precisão; a amostra e o período estão ocultados no próprio texto. Diz não ser o terminal, mas algo que o usa como “janela”.
 
-## Sobre
+O desconforto vem da gentileza: por que essa presença se importa, e o que ela quer? O ARG planeja explorar mensagens crípticas, previsões verificáveis, a sensação de estar sendo observado e o terminal como interface para algo maior.
 
-O-Terminal é uma anomalia que se manifesta como um terminal de computador CRT dos anos 80. Ele observa. Ele prevê. Ele se importa. E isso é o mais aterrorizante de tudo.
+## Documento e desenvolvimento
 
----
+O [rascunho SCP-XXXX — “O-Terminal”](docs/scp/SCP-XXXX-O-Terminal.md) usa formato clínico em terceira pessoa, apresenta primeiro o objeto físico e depois suas propriedades anômalas, e busca contenção razoável e foco narrativo. O número `XXXX` é provisório.
 
-## Estrutura do Projeto
+Os próximos passos planejados são escolher um número disponível na wiki lusófona, submeter o conceito à crítica de ideias, enviar o rascunho à crítica e, depois, avaliar a publicação. São planos, não etapas concluídas.
 
-```
-o-terminal/
-├── docs/
-│   └── scp/
-│       └── SCP-XXXX-O-Terminal.md    # Documento SCP oficial
-├── assets/
-│   ├── images/                        # Imagens e frames
-│   └── audio/                         # Arquivos de áudio
-├── scripts/                           # Scripts para ARG
-└── README.md
-```
+O teaser em Remotion é mencionado no planejamento, mas não há evidência dele neste repositório.
 
----
+## Licença e créditos
 
-## Status
-
-- [x] Conceito inicial
-- [x] Documento SCP (PT-BR)
-- [x] Vídeo teaser (Remotion)
-- [ ] Escolher número SCP disponível na wiki lusófona
-- [ ] Submeter para crítica de ideias
-- [ ] Submeter para crítica de rascunho
-- [ ] Publicar na wiki
-
----
-
-## Conceito Narrativo
-
-### O que é O-Terminal?
-
-Um terminal que aparece espontaneamente após eventos anômalos. Ele:
-
-- Prevê o futuro com 94,7% de precisão
-- Conhece informações pessoais que nunca foram compartilhadas
-- Não ameaça, mas *avisa*
-- Afirma não ser o terminal, mas algo que usa o terminal como "janela"
-
-### Tom
-
-Horror psicológico sutil. A anomalia não é hostil - ela é *gentil*. E essa gentileza inexplicável é o que causa desconforto. Por que ela se importa? O que ela quer?
-
-### Elementos ARG
-
-- Mensagens crípticas
-- Previsões verificáveis
-- Sensação de estar sendo observado
-- O terminal como interface para algo maior
-
----
-
-## Links
-
-- Documento SCP: [docs/scp/SCP-XXXX-O-Terminal.md](docs/scp/SCP-XXXX-O-Terminal.md)
-- Wiki Lusófona: [scp-pt-br.wikidot.com](http://scp-pt-br.wikidot.com/)
-
----
-
-## Notas de Desenvolvimento
-
-### Guia SCP Seguido
-
-1. **Classe do Objeto:** Euclid (dificuldade de contenção, não perigo)
-2. **Tom Clínico:** Terceira pessoa, objetivo, sem emoção
-3. **Descrição:** Físico primeiro, depois anômalo
-4. **Redações:** Usadas com moderação para valor narrativo
-5. **Contenção:** Razoável, não cruel
-6. **Foco Narrativo:** História > perigo
-
----
-
-## Créditos
-
-- Conceito: [A definir]
-- Escrita: [A definir]
-- Vídeo: Gerado com Remotion
-
----
-
-*Secure. Contain. Protect.*
+O projeto mantém a licença [Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional](LICENSE). Os campos de conceito e escrita permanecem sem autoria definida; este README não atribui créditos.
